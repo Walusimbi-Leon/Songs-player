@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="package_name" translatable="false">org.sgss.songsplayer</string>
+    <string name="app_name" translatable="false">Songs player</string>
+    <string name="my_email" translatable="false">walusimbileon2@gmail.com</string>
+    <string name="my_fake_email" translatable="false">walusimbileon2@gmail.com</string>
+    <string name="donate_url" translatable="false">https://donate-to-sgss.pages.dev/</string>
+    <string name="github_url" translatable="false">https://www.github.com/Walusimbi-Leon</string>
+    <string name="amazon_url" translatable="false">https://www.amazon.com/author/walusimbileon</string>
+    <string name="linkedin_url" translatable="false">https://www.linkedin.com/in/walusimbileon</string>
+    <string name="sgss_linkedin_url" translatable="false">https://www.linkedin.com/company/sgss-org</string>
+    <string name="discord_url" translatable="false">https://discord.gg/sRdgEJmDwp</string>
+</resources>
